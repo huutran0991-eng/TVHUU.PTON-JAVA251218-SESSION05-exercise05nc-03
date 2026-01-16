@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            position: relative;
+            width: 360px;
+            height: 220px;
+            overflow: hidden;
+            
+        }
+
+        /* background image */
+        .card-img {
+            width: 100%;
+            height: 100%;
+            }
+
+        /* dark overlay */
+        .overlay {
+            position: absolute;
+            inset: 0;
+            /* 薄厚色 */
+            background: linear-gradient(to top,
+                    rgba(0, 0, 0, 0.7),
+                    rgba(0, 0, 0, 0.2));
+        }
+
+        /* text content */
+        .content {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color:white;
+            max-width: 80%;
+            /* 文字の長さの定義 */
+        }
+
+        .content h2 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .content p {
+            margin: 8px 0 14px;
+            font-size: 14px;
+            line-height: 1.4;
+            opacity: 0.9;
+        }
+
+        /* explore button */
+        .explore {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            /*  */
+        }
+
+        .arrow {
+            display: inline-flex;
+            width: 22px;
+            height: 22px;
+            border: 1px solid white;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img src="../SESSION1/image/idol work.webp" width="400px" height="450px" class="card-img">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+            <h2>Latest Thinking</h2>
+            <p>Equip yourself with RikkeiSoft latest knowledge.</p>
+
+            <div class="explore">
+                Explore
+                <span class="arrow">➜</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
